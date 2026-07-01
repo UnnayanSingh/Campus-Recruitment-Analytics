@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 🎓 Campus Recruitment Analytics Dashboard
 
 An interactive **Power BI Dashboard** built to analyze campus recruitment data and provide actionable insights into placement performance, recruiter activity, student analytics, and hiring trends.
@@ -358,4 +357,3 @@ Unnayan Singh
 🔗 LinkedIn: https://www.linkedin.com/in/unnayan-singh-2b9062289
 
 🐙 GitHub: [@Unnayan-Singh](https://github.com/Unnayan-Singh)
->>>>>>> a0cd84c0d3a20011512b19cef42567fa8dd19660
